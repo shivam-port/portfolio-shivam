@@ -378,3 +378,29 @@ h2 {
 .navbar ul li a[href$=".pdf"]:hover {
     background: #0ea5e9;
 }
+#topBtn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+
+    background: #38bdf8;
+    color: white;
+    border: none;
+    border-radius: 50%;
+
+    width: 45px;
+    height: 45px;
+
+    font-size: 20px;
+    cursor: pointer;
+
+    display: none; /* hidden by default */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+
+    transition: 0.3s;
+}
+
+#topBtn:hover {
+    background: #0ea5e9;
+    transform: translateY(-3px);
+}
