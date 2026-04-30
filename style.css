@@ -420,4 +420,13 @@ h2 {
     z-index: 9999;
 }* {
     cursor: none !important;
+}@media (max-width: 768px) {
+    * {
+        cursor: auto !important;
+    }
+
+    .cursor,
+    .cursor-trail {
+        display: none;
+    }
 }
